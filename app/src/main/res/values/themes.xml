@@ -1,0 +1,25 @@
+<resources>
+    <!-- Thème principal de l'application -->
+    <style name="Theme.Sensor" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Couleurs primaires -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Couleurs secondaires -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Fond de fenêtre (évite l'écran noir) -->
+        <item name="android:windowBackground">@color/white</item>
+
+        <!-- Couleurs de texte pour NavigationView -->
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/black</item>
+    </style>
+
+    <style name="Theme.Sensor.AppBarOverlay" parent="ThemeOverlay.MaterialComponents.Dark.ActionBar" />
+    <style name="Theme.Sensor.PopupOverlay" parent="ThemeOverlay.MaterialComponents.Light" />
+</resources>
